@@ -14,7 +14,6 @@ Add a tunnel-specific script to `package.json`:
 }
 ```
 
-
 Adjust your vite config to react to the 'mode' parameter:
 
 ```ts
@@ -29,7 +28,7 @@ export default defineConfig(({mode}) => ({
 }))
 ```
 
-Options: 
+Options:
 
 * `bin`: path to the tailscale cli
 * `onReady(url)`: a callback function called when the external url is known.
