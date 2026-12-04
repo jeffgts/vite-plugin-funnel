@@ -1,8 +1,8 @@
 # vite-plugin-funnel
 
-Expose your Vite dev server to the internet with [Tailscale Funnel](https://tailscale.com/kb/1223/funnel).
+Expose your Vite dev server to the internet with [Tailscale Funnel](https://tailscale.com/kb/1223/funnel). Useful for development of Oauth applications and webhooks, if you're already using Tailscale.
 
-Requires the `tailscale` CLI, a logged-in node, and Funnel enabled in your tailnet policy.
+Requires the `tailscale` CLI ( verison 1.52+ ), a logged-in tailscale node, and [Funnel enabled in your tailnet policy](https://tailscale.com/docs/features/tailscale-funnel)
 
 Add a tunnel-specific script to `package.json`:
 
@@ -23,9 +23,6 @@ import { defineConfig } from 'vite'
 import funnel from '../src/index.ts'
 
 export default defineConfig(({mode}) => ({
-  server: {
-    port: 3000,
-  },
   plugins: [
     mode === 'funnel' && funnel()
   ],
