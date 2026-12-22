@@ -10,5 +10,15 @@
   "keywords": ["vite-plugin", "tailscale", "funnel"],
   "license": "MIT",
   "peerDependencies": { "vite": ">=5" },
-  "devDependencies": { "@types/node": "*", "typescript": "*", "vite": "*" }
+  "devDependencies": { "@types/node": "*", "typescript": "*", "vite": "*" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeffgca/vite-plugin-funnel.git"
+  },
+  "homepage": "https://jeffgca.github.io/vite-plugin-funnel/",
+  "bugs": { "url": "https://github.com/jeffgca/vite-plugin-funnel/issues" },
+  "author": {
+    "name": "Jeff Griffiths ( jeffgca )",
+    "url": "https://github.com/jeffgca"
+  }
 }
